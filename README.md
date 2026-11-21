@@ -20,7 +20,7 @@
 - 🌱 Currently learning: deep learning with TensorFlow/Keras, building and deploying APIs with FastAPI
 - 🤝 Co-founder of **Feel and Support Organization (FSO)**: career counseling for 5,000+ students and two community libraries in Shigar, Gilgit-Baltistan
 - 🗣️ Languages: English, Urdu, Balti
-- 📫 Open to AI/ML internships. Reach me at **eehtisham26@gmail.com**
+- 📫 Open to AI/ML Role. Reach me at **eehtisham26@gmail.com**
 
 ---
 
