@@ -30,7 +30,7 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Machine Learning & AI**
+**Machine Learning, CV & LLM Tooling**
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -38,6 +38,8 @@
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
 
 **Backend, Web & Databases**
 
@@ -55,8 +57,6 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
----
-
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |
@@ -64,7 +64,6 @@
 | **DocuLens** | Multimodal Document Intelligence & Evidence-Grounded RAG application using hybrid search (BM25 + dense embeddings), benchmarked on a 4,772-page multilingual corpus. | Python, PyMuPDF, FAISS, Gemini API, Streamlit |
 | **Multi-Class Road Vehicle Detector** | Object detection model trained on an augmented 9,326-image dataset to classify cars, buses, trucks, two-wheelers, three-wheelers, and tractors. | Python, Roboflow, Computer Vision |
 | **Travel Recommendation System** | Content-based recommender for Pakistani destinations (focused on Gilgit-Baltistan) using TF-IDF + cosine similarity with regional filtering and unit tests. | Python, pandas, scikit-learn, Streamlit |
-| **Quiz Assistant** | Manifest V3 Chrome Extension paired with a backend API for context-aware question answering. | FastAPI, JavaScript, Gemini API |
 | **Travel Buddy** *(In Progress)* | Tour marketplace platform supporting scheduled 3-day/7-day trips, custom packages, and AI-assisted itinerary planning. | FastAPI, Python, MySQL, Groq / Gemini API |
 
 > 👉 Source code and documentation are available in the pinned repositories below.
