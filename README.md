@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm Ehtisham Elahi 👋</h1>
 
 <p align="center">
- 
-    Building recommender systems, ML classifiers, and AI-powered apps with Python.
+  Computer Science Undergrad building applied ML systems, RAG pipelines, and AI-powered web apps.
 </p>
 
 <p align="center">
@@ -14,13 +13,12 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.S. Computer Science at the University of Lahore (expected Jun 2027)
-- 🤖 Focused on applied machine learning: model training, evaluation, and recommendation systems
-- 🧪 Currently building **Travel Buddy**, an AI-powered tourism marketplace (Next.js + FastAPI + PostgreSQL)
-- 🌱 Currently learning: deep learning with TensorFlow/Keras, building and deploying APIs with FastAPI
-- 🤝 Co-founder of **Feel and Support Organization (FSO)**: career counseling for 5,000+ students and two community libraries in Shigar, Gilgit-Baltistan
+- 🎓 B.S. Computer Science at the University of Lahore *(Expected June 2027)*
+- 🤖 Focused on applied machine learning: RAG architectures, computer vision, audio deepfake detection research, and recommendation systems
+- 🧪 Currently building **Travel Buddy**, a tour marketplace and AI trip-planning platform
+- 🤝 Co-founder of **Feel and Support Organization (FSO)** (est. 2021): led career counseling for 5,000+ students and established two community libraries in Shigar, Gilgit-Baltistan
 - 🗣️ Languages: English, Urdu, Balti
-- 📫 Open to AI/ML Role. Reach me at **eehtisham26@gmail.com**
+- 📫 Open to AI/ML  Roles — reach me at **eehtisham26@gmail.com**
 
 ---
 
@@ -32,28 +30,27 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Machine Learning & Data**
+**Machine Learning & AI**
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white)
 
-**Backend & Apps**
+**Backend, Web & Databases**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Tools**
+**Tools & Environments**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
@@ -64,29 +61,28 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Travel Recommendation System** | Content-based recommender for Pakistani destinations (especially Gilgit-Baltistan). Matches user interests to destination tags using TF-IDF + cosine similarity, with regional filtering, exact/partial matching, and unit tests. | Python, pandas, scikit-learn, Streamlit |
-| **Heart Disease Detection** | Classification workflow predicting heart disease risk, with data cleaning and feature preprocessing. | Python, pandas, scikit-learn |
-| **Mini-Facebook: Social Network Simulator** | Adjacency-list social graph with BFS-based friend recommendations (O(V + E)). | C++, DSA, Graph Theory |
-| **Travel Buddy** *(in progress)* | Tourism marketplace with verified tour companies, trip booking, role-based auth, and an AI itinerary planner using Grok and Gemini. | Next.js, FastAPI, PostgreSQL |
+| **DocuLens** | Multimodal Document Intelligence & Evidence-Grounded RAG application using hybrid search (BM25 + dense embeddings), benchmarked on a 4,772-page multilingual corpus. | Python, PyMuPDF, FAISS, Gemini API, Streamlit |
+| **Multi-Class Road Vehicle Detector** | Object detection model trained on an augmented 9,326-image dataset to classify cars, buses, trucks, two-wheelers, three-wheelers, and tractors. | Python, Roboflow, Computer Vision |
+| **Travel Recommendation System** | Content-based recommender for Pakistani destinations (focused on Gilgit-Baltistan) using TF-IDF + cosine similarity with regional filtering and unit tests. | Python, pandas, scikit-learn, Streamlit |
+| **Quiz Assistant** | Manifest V3 Chrome Extension paired with a backend API for context-aware question answering. | FastAPI, JavaScript, Gemini API |
+| **Travel Buddy** *(In Progress)* | Tour marketplace platform supporting scheduled 3-day/7-day trips, custom packages, and AI-assisted itinerary planning. | FastAPI, Python, MySQL, Groq / Gemini API |
 
-> 👉 Links to each repo: see the pinned repositories below.
-
----
-
-## 💼 Experience
-
-- **Python Development Intern**, Imperial Byte (Remote), Jul–Sep 2026: Python scripts with NumPy and pandas for data-processing and model-training workflows.
-- **AI Automation & Business Development Intern**, Mavericks United, Jul–Aug 2026: Tested AI-integrated learning platform features, reported defects across AI modules, supported pre-deployment QA.
-- **HR Executive**, Feel and Support Organization, Feb 2026–Present: Volunteer recruitment, screening, onboarding, and role allocation.
-- **Co-Founder & Vice President**, Feel and Support Organization, Jan 2024–Jan 2026.
+> 👉 Source code and documentation are available in the pinned repositories below.
 
 ---
 
-## 🏅 Certifications & Awards
+## 🔬 Research & Experience
 
-- Huawei HCIA-AI (2026)
-- Advanced Python Programming (self-study, 2025)
-- Young Activist Award, FSO (2024)
+- **Undergraduate ML Researcher** *(Ongoing)*: Co-authoring an empirical study analyzing inference cost vs. robustness in audio deepfake detection (Wav2Vec2, AASIST, ASVspoof 2019 LA & In-the-Wild datasets).
+- **Python Development Intern**, Imperial Byte *(Remote, Jul 2026 – Sep 2026)*: Built modular Python scripts using NumPy and pandas for data-processing workflows and interactive utilities.
+- **Software Development & QA Intern**, Mavericks United *(May 2026 – Jul 2026)*: Assisted the engineering team with development tasks and executed pre-deployment Software Quality Assurance (SQA) on an AI-integrated learning platform.
+- **Co-Founder & HR Executive**, Feel and Support Organization (FSO) *(2021 – Present)*: Co-founded the youth-led non-profit, previously served as Vice President, and currently manage volunteer recruitment, screening, and onboarding.
+
+---
+
+## 🏅 Certifications
+
+- **Huawei HCIA-AI** (2026)
 
 ---
 
@@ -99,4 +95,4 @@
 
 ---
 
-<p align="center">⭐ If something here is useful, a star on the repo goes a long way.</p>
+<p align="center">⭐ Feel free to explore the repositories below and star anything you find useful.</p>
