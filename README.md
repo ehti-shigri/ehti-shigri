@@ -75,7 +75,7 @@
 - **Undergraduate ML Researcher** *(Ongoing)*: Co-authoring an empirical study analyzing inference cost vs. robustness in audio deepfake detection (Wav2Vec2, AASIST, ASVspoof 2019 LA & In-the-Wild datasets).
 - **Python Development Intern**, Imperial Byte *(Remote, Jul 2026 – Sep 2026)*: Built modular Python scripts using NumPy and pandas for data-processing workflows and interactive utilities.
 - **Software Development & QA Intern**, Mavericks United *(May 2026 – Jul 2026)*: Assisted the engineering team with development tasks and executed pre-deployment Software Quality Assurance (SQA) on an AI-integrated learning platform.
-- **Co-Founder & HR Executive**, Feel and Support Organization (FSO) *(2021 – Present)*: Co-founded the youth-led non-profit, previously served as Vice President, and currently manage volunteer recruitment, screening, and onboarding.
+- **Co-Founder & Head Of HR**, Feel and Support Organization (FSO) *(2021 – Present)*: Co-founded the youth-led non-profit, previously served as Vice President, and currently manage volunteer recruitment, screening, and onboarding.
 
 ---
 
